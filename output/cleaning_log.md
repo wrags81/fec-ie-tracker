@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-11-28T15:15:05.
+Data pulled 2026-11-29T15:44:30.
 
 ## Rows pulled
 
 - Processed Schedule E rows, House and Senate candidates, 2026 cycle: 83,152 from 1,060 committees
-- Raw e-file feed rows from filings received in the last 7 days: 535 distinct transactions (535 rows returned across overlapping pages)
+- Raw e-file feed rows from filings received in the last 7 days: 540 distinct transactions (540 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -13,22 +13,22 @@ Independent expenditures only. "All other committees" is every committee not nam
 
 | Step | Committee | Rows | Amount |
 |---|---|---|---|
-| 1a. E-file rows added (filings not yet in processed data) | All other committees | 471 | $15,988,681 |
-| 1a. E-file rows added (filings not yet in processed data) | **All** | **471** | **$15,988,681** |
+| 1a. E-file rows added (filings not yet in processed data) | All other committees | 476 | $15,980,947 |
+| 1a. E-file rows added (filings not yet in processed data) | **All** | **476** | **$15,980,947** |
 | 1b. E-file-only rows ignored (filing already superseded by an amendment) | All other committees | 11 | $142,287 |
 | 1b. E-file-only rows ignored (filing already superseded by an amendment) | **All** | **11** | **$142,287** |
-| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 255 | $8,374,319 |
-| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | **All** | **255** | **$8,374,319** |
+| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 249 | $8,216,319 |
+| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | **All** | **249** | **$8,216,319** |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | All other committees | 4,059 | $210,415,027 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | HMP | 304 | $35,042,403 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | **All** | **4,363** | **$245,457,429** |
-| 3. Dropped: memo / memoed-subtotal rows | All other committees | 3,822 | $8,031,131,214 |
+| 3. Dropped: memo / memoed-subtotal rows | All other committees | 3,823 | $8,031,131,214 |
 | 3. Dropped: memo / memoed-subtotal rows | HMP | 18 | $1,103,316 |
 | 3. Dropped: memo / memoed-subtotal rows | North Star | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | WinSenate | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | SLF | 2 | $2,060 |
-| 3. Dropped: memo / memoed-subtotal rows | **All** | **3,844** | **$8,032,336,589** |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,120 | $1,266,777,705 |
+| 3. Dropped: memo / memoed-subtotal rows | **All** | **3,845** | **$8,032,336,589** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,126 | $1,266,945,705 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | SLF | 494 | $248,266,539 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | No Going Back PAC | 1,146 | $183,785,844 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | WinSenate | 279 | $167,602,079 |
@@ -42,7 +42,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Georgia Way | 9 | $7,120,071 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | Cornhusker Majority | 25 | $7,079,253 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Maine Standard | 15 | $6,796,637 |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **23,737** | **$2,371,222,015** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **23,743** | **$2,371,390,015** |
 | 4b. Dropped: notice duplicating a kept regular-report row (same race, amount and dates) | No Going Back PAC | 28 | $4,706,845 |
 | 4b. Dropped: notice duplicating a kept regular-report row (same race, amount and dates) | Safety & Affordability PAC | 4 | $3,661,025 |
 | 4b. Dropped: notice duplicating a kept regular-report row (same race, amount and dates) | **All** | **32** | **$8,367,870** |
@@ -69,7 +69,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (special) | HMP | 6 | $930,876 |
 | 5. Dropped: not 2026 general (special) | **All** | **752** | **$30,151,346** |
 
-Final cleaned general-election independent expenditure rows: **35,552**, $2,802,872,318.
+Final cleaned general-election independent expenditure rows: **35,556**, $2,802,854,584.
 
 Coordinated party expenditure rows added (Schedule F): **1,335**, $270,313,802.
 - NRCC filing 2039287: 213 Schedule F rows read from the raw filing because the API had not loaded them
@@ -239,7 +239,7 @@ These rows were filed under a state or district that disagrees with the candidat
 | MAGA Inc. | 2026-10-28 | 2026-10-29 | 34 | $7,760,000 |
 | No Going Back PAC | 2026-11-03 | 2026-11-03 | 1,730 | $271,919,306 |
 | Safety & Affordability PAC | 2026-10-30 | 2026-10-30 | 100 | $63,209,520 |
-| Other R | 2026-11-03 | 2026-11-28 | 9,400 | $602,576,922 |
+| Other R | 2026-11-03 | 2026-11-28 | 9,398 | $602,557,921 |
 | HMP | 2026-10-31 | 2026-11-01 | 1,051 | $201,877,784 |
 | DCCC | 2026-10-13 | n/a | 345 | $60,946,873 |
 | SMP | no general-election spending | n/a | 0 | $0 |
@@ -248,4 +248,4 @@ These rows were filed under a state or district that disagrees with the candidat
 | North Star | 2026-10-30 | 2026-10-31 | 42 | $10,453,065 |
 | The Georgia Way | 2026-09-29 | 2026-10-15 | 7 | $6,058,657 |
 | DSCC | 2026-10-14 | n/a | 258 | $38,384,907 |
-| Other D | 2026-11-23 | 2026-11-28 | 21,548 | $800,710,560 |
+| Other D | 2026-11-23 | 2026-11-29 | 21,554 | $800,711,827 |
