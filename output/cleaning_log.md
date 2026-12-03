@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-12-02T10:34:32.
+Data pulled 2026-12-03T10:17:16.
 
 ## Rows pulled
 
-- Processed Schedule E rows, House and Senate candidates, 2026 cycle: 83,168 from 1,061 committees
-- Raw e-file feed rows from filings received in the last 7 days: 2,569 distinct transactions (4,530 rows returned across overlapping pages)
+- Processed Schedule E rows, House and Senate candidates, 2026 cycle: 83,218 from 1,061 committees
+- Raw e-file feed rows from filings received in the last 7 days: 4,953 distinct transactions (9,905 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -13,20 +13,22 @@ Independent expenditures only. "All other committees" is every committee not nam
 
 | Step | Committee | Rows | Amount |
 |---|---|---|---|
-| 1a. E-file rows added (filings not yet in processed data) | All other committees | 2,536 | $29,014,055 |
-| 1a. E-file rows added (filings not yet in processed data) | **All** | **2,536** | **$29,014,055** |
-| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 115 | $3,650,152 |
-| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | **All** | **115** | **$3,650,152** |
-| 2. Dropped: superseded amendment (not the most recent version of the filing) | All other committees | 4,069 | $210,971,615 |
+| 1a. E-file rows added (filings not yet in processed data) | All other committees | 4,862 | $93,800,112 |
+| 1a. E-file rows added (filings not yet in processed data) | **All** | **4,862** | **$93,800,112** |
+| 1b. E-file-only rows ignored (filing already superseded by an amendment) | All other committees | 14 | $366,614 |
+| 1b. E-file-only rows ignored (filing already superseded by an amendment) | **All** | **14** | **$366,614** |
+| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 177 | $7,783,604 |
+| 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | **All** | **177** | **$7,783,604** |
+| 2. Dropped: superseded amendment (not the most recent version of the filing) | All other committees | 4,112 | $211,124,634 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | HMP | 304 | $35,042,403 |
-| 2. Dropped: superseded amendment (not the most recent version of the filing) | **All** | **4,373** | **$246,014,018** |
-| 3. Dropped: memo / memoed-subtotal rows | All other committees | 3,898 | $8,031,700,236 |
+| 2. Dropped: superseded amendment (not the most recent version of the filing) | **All** | **4,416** | **$246,167,036** |
+| 3. Dropped: memo / memoed-subtotal rows | All other committees | 4,507 | $8,032,131,299 |
 | 3. Dropped: memo / memoed-subtotal rows | HMP | 18 | $1,103,316 |
 | 3. Dropped: memo / memoed-subtotal rows | North Star | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | WinSenate | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | SLF | 2 | $2,060 |
-| 3. Dropped: memo / memoed-subtotal rows | **All** | **3,920** | **$8,032,905,611** |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 21,945 | $1,290,502,384 |
+| 3. Dropped: memo / memoed-subtotal rows | **All** | **4,529** | **$8,033,336,675** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 23,493 | $1,368,561,647 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | SLF | 494 | $248,266,539 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | No Going Back PAC | 1,146 | $183,785,844 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | WinSenate | 279 | $167,602,079 |
@@ -40,7 +42,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Georgia Way | 9 | $7,120,071 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | Cornhusker Majority | 25 | $7,079,253 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Maine Standard | 15 | $6,796,637 |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **25,562** | **$2,394,946,694** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **27,110** | **$2,473,005,956** |
 | 4b. Dropped: notice duplicating a kept regular-report row (same race, amount and dates) | No Going Back PAC | 28 | $4,706,845 |
 | 4b. Dropped: notice duplicating a kept regular-report row (same race, amount and dates) | Safety & Affordability PAC | 4 | $3,661,025 |
 | 4b. Dropped: notice duplicating a kept regular-report row (same race, amount and dates) | **All** | **32** | **$8,367,870** |
@@ -49,27 +51,27 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (general in another year) | All other committees | 482 | $1,001,180,228 |
 | 5. Dropped: not 2026 general (general in another year) | HMP | 3 | $30,906 |
 | 5. Dropped: not 2026 general (general in another year) | **All** | **485** | **$1,001,211,134** |
-| 5. Dropped: not 2026 general (no or other code) | All other committees | 1 | $598 |
-| 5. Dropped: not 2026 general (no or other code) | **All** | **1** | **$598** |
-| 5. Dropped: not 2026 general (other) | All other committees | 16 | $1,000,936,066 |
+| 5. Dropped: not 2026 general (no or other code) | All other committees | 2 | $656 |
+| 5. Dropped: not 2026 general (no or other code) | **All** | **2** | **$656** |
+| 5. Dropped: not 2026 general (other) | All other committees | 14 | $1,000,917,866 |
 | 5. Dropped: not 2026 general (other) | No Going Back PAC | 2 | $903,000 |
 | 5. Dropped: not 2026 general (other) | MAGA Inc. | 7 | $45,000 |
-| 5. Dropped: not 2026 general (other) | **All** | **25** | **$1,001,884,066** |
-| 5. Dropped: not 2026 general (primary) | All other committees | 13,122 | $1,708,342,297 |
+| 5. Dropped: not 2026 general (other) | **All** | **23** | **$1,001,865,866** |
+| 5. Dropped: not 2026 general (primary) | All other committees | 13,121 | $1,708,341,315 |
 | 5. Dropped: not 2026 general (primary) | SLF | 83 | $6,844,268 |
 | 5. Dropped: not 2026 general (primary) | North Star | 2 | $1,010,128 |
 | 5. Dropped: not 2026 general (primary) | WinSenate | 4 | $617,896 |
 | 5. Dropped: not 2026 general (primary) | CLF | 21 | $264,240 |
-| 5. Dropped: not 2026 general (primary) | **All** | **13,232** | **$1,717,078,829** |
-| 5. Dropped: not 2026 general (runoff) | All other committees | 750 | $63,891,308 |
+| 5. Dropped: not 2026 general (primary) | **All** | **13,231** | **$1,717,077,846** |
+| 5. Dropped: not 2026 general (runoff) | All other committees | 756 | $64,369,687 |
 | 5. Dropped: not 2026 general (runoff) | MAGA Inc. | 2 | $827,711 |
-| 5. Dropped: not 2026 general (runoff) | **All** | **752** | **$64,719,019** |
+| 5. Dropped: not 2026 general (runoff) | **All** | **758** | **$65,197,398** |
 | 5. Dropped: not 2026 general (special) | All other committees | 713 | $27,512,208 |
 | 5. Dropped: not 2026 general (special) | MAGA Inc. | 33 | $1,708,262 |
 | 5. Dropped: not 2026 general (special) | HMP | 6 | $930,876 |
 | 5. Dropped: not 2026 general (special) | **All** | **752** | **$30,151,346** |
 
-Final cleaned general-election independent expenditure rows: **35,864**, $2,796,517,030.
+Final cleaned general-election independent expenditure rows: **35,983**, $2,778,639,665.
 
 Coordinated party expenditure rows added (Schedule F): **1,335**, $270,313,802.
 - NRCC filing 2039287: 213 Schedule F rows read from the raw filing because the API had not loaded them
@@ -85,7 +87,7 @@ Notice cut-off for the named committees (latest regular-report coverage end date
 
 ## Expenditures by other committees that could not be assigned to a party side
 
-576 rows, $1,010,162,634. These are left out of the tables and charts.
+567 rows, $1,010,204,077. These are left out of the tables and charts.
 
 | Race | Candidate | Party | Support/oppose | Rows | Amount |
 |---|---|---|---|---|---|
@@ -95,8 +97,8 @@ Notice cut-off for the named committees (latest regular-report coverage end date
 | IA-SEN | LAEHN, THOMAS RAYMOND DR. | LIB | S | 24 | $943,098 |
 | SC-SEN | HACKETT, MARK | nan | S | 18 | $608,468 |
 | KS-SEN | GRAHAM, DAVID C. | LIB | S | 18 | $606,261 |
-| VA-02 | BAKER, MATTHEW | IND | S | 19 | $301,988 |
-| MI-04 | BARNETT, SHAFINA CHE | GRE | S | 11 | $263,974 |
+| VA-02 | BAKER, MATTHEW | IND | S | 19 | $301,984 |
+| MI-04 | BARNETT, SHAFINA | GRE | S | 11 | $263,972 |
 | KY-06 | BOWMAN, JAY | nan | S | 19 | $217,505 |
 | IA-01 | BRIDGFORD, MICHAEL | IND | S | 19 | $198,883 |
 | NV-02 | CHAPMAN, LYNN | IAP | S | 19 | $192,742 |
@@ -113,9 +115,9 @@ Notice cut-off for the named committees (latest regular-report coverage end date
 | NH-SEN | LAPLANTE, EDMOND | RNC | S | 7 | $115,799 |
 | IA-SEN | LAEHN, THOMAS DR. | LIB | O | 1 | $101,120 |
 | AZ-01 | ALPONTE, MONICA MARIA | LIB | S | 14 | $98,844 |
-| AZ-06 | PETERS, JEREME LANCE | LIB | S | 12 | $91,859 |
+| NY-23 | LANGWORTHY, NICK | nan | S | 1 | $95,900 |
 
-Plus 60 smaller groups totalling $1,162,790.
+Plus 58 smaller groups totalling $1,200,198.
 
 5 rows ($946,106) are dated after the current week; they are in the transaction file but not the weekly tables or charts.
 
@@ -175,7 +177,6 @@ These rows were filed under a state or district that disagrees with the candidat
 | BUILDING A STRONG AMERICA | ECHOLS, MICHAEL CHARLES | LA-06 | LA-05 | 1 | $85,000 |
 | CENTER FORWARD COMMITTEE | JAMES, LINDSAY | IA-08 | IA-02 | 1 | $200,000 |
 | CITIZENS FOR A MORE AFFORDABLE FLORIDA | MOSKOWITZ, JARED | FL-23 | FL-25 | 2 | $67,658 |
-| CLEAN WAVE | EL-SAYED, ABDUL | MN-SEN | MI-SEN | 1 | $2,150 |
 | CLUB FOR GROWTH PAC | MIGUEZ, BLAKE | LA-05 | LA-06 | 2 | $4,017 |
 | DCCC | MOSKOWITZ, JARED | FL-23 | FL-25 | 6 | $2,785,000 |
 | FREEDOM CAUCUS FUND | BOEBERT, LAUREN | CO-03 | CO-04 | 13 | $389,491 |
@@ -240,7 +241,7 @@ These rows were filed under a state or district that disagrees with the candidat
 | MAGA Inc. | 2026-10-28 | 2026-10-29 | 34 | $7,760,000 |
 | No Going Back PAC | 2026-11-03 | 2026-11-03 | 1,730 | $271,919,306 |
 | Safety & Affordability PAC | 2026-10-30 | 2026-10-30 | 100 | $63,209,520 |
-| Other R | 2026-11-05 | 2026-12-02 | 9,434 | $598,530,295 |
+| Other R | 2026-11-05 | 2026-12-03 | 9,383 | $589,301,787 |
 | HMP | 2026-10-31 | 2026-11-01 | 1,051 | $201,877,784 |
 | DCCC | 2026-10-13 | n/a | 345 | $60,946,873 |
 | SMP | no general-election spending | n/a | 0 | $0 |
@@ -249,4 +250,4 @@ These rows were filed under a state or district that disagrees with the candidat
 | North Star | 2026-10-30 | 2026-10-31 | 42 | $10,453,065 |
 | The Georgia Way | 2026-09-29 | 2026-10-15 | 7 | $6,058,657 |
 | DSCC | 2026-10-14 | n/a | 258 | $38,384,907 |
-| Other D | 2026-11-26 | 2026-12-01 | 21,826 | $798,401,899 |
+| Other D | 2026-11-26 | 2026-12-03 | 21,996 | $789,753,041 |
