@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-12-18T13:08:15.
+Data pulled 2026-12-19T12:13:40.
 
 ## Rows pulled
 
 - Processed Schedule E rows, House and Senate candidates, 2026 cycle: 84,386 from 1,063 committees
-- Raw e-file feed rows from filings received in the last 7 days: 355 distinct transactions (355 rows returned across overlapping pages)
+- Raw e-file feed rows from filings received in the last 7 days: 364 distinct transactions (364 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -13,9 +13,9 @@ Independent expenditures only. "All other committees" is every committee not nam
 
 | Step | Committee | Rows | Amount |
 |---|---|---|---|
-| 1a. E-file rows added (filings not yet in processed data) | All other committees | 191 | $7,879,675 |
+| 1a. E-file rows added (filings not yet in processed data) | All other committees | 209 | $7,879,161 |
 | 1a. E-file rows added (filings not yet in processed data) | Cornhusker Majority | 15 | $4,745,563 |
-| 1a. E-file rows added (filings not yet in processed data) | **All** | **206** | **$12,625,238** |
+| 1a. E-file rows added (filings not yet in processed data) | **All** | **224** | **$12,624,724** |
 | 1b. E-file-only rows ignored (filing already superseded by an amendment) | All other committees | 79 | $4,825,225 |
 | 1b. E-file-only rows ignored (filing already superseded by an amendment) | **All** | **79** | **$4,825,225** |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 60 | $5,584,766 |
@@ -26,13 +26,13 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | HMP | 304 | $35,042,403 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | No Going Back PAC | 57 | $20,393,712 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | **All** | **4,872** | **$316,309,891** |
-| 3. Dropped: memo / memoed-subtotal rows | All other committees | 3,838 | $8,031,244,396 |
+| 3. Dropped: memo / memoed-subtotal rows | All other committees | 3,835 | $8,031,240,110 |
 | 3. Dropped: memo / memoed-subtotal rows | HMP | 18 | $1,103,316 |
 | 3. Dropped: memo / memoed-subtotal rows | North Star | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | WinSenate | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | SLF | 2 | $2,060 |
-| 3. Dropped: memo / memoed-subtotal rows | **All** | **3,860** | **$8,032,449,772** |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,625 | $1,295,445,468 |
+| 3. Dropped: memo / memoed-subtotal rows | **All** | **3,857** | **$8,032,445,486** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,645 | $1,295,447,648 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | SLF | 847 | $352,650,468 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | HMP | 1,536 | $282,886,042 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | WinSenate | 463 | $282,361,352 |
@@ -46,7 +46,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Maine Standard | 20 | $9,914,100 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Georgia Way | 9 | $7,120,071 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | Cornhusker Majority | 25 | $7,079,253 |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **26,484** | **$3,066,730,010** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **26,504** | **$3,066,732,190** |
 | 5. Dropped: not 2026 general (convention) | All other committees | 8 | $1,227 |
 | 5. Dropped: not 2026 general (convention) | **All** | **8** | **$1,227** |
 | 5. Dropped: not 2026 general (general in another year) | All other committees | 483 | $1,001,330,228 |
@@ -71,7 +71,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (special) | HMP | 6 | $930,876 |
 | 5. Dropped: not 2026 general (special) | **All** | **752** | **$30,151,346** |
 
-Final cleaned general-election independent expenditure rows: **33,471**, $2,180,219,317.
+Final cleaned general-election independent expenditure rows: **33,472**, $2,180,220,913.
 
 Coordinated party expenditure rows added (Schedule F): **2,248**, $394,922,179.
 - NRCC filing 2033415: 339 Schedule F rows read from the raw filing because the API had not loaded them
@@ -91,7 +91,7 @@ Notice cut-off for the named committees (latest regular-report coverage end date
 
 ## Expenditures by other committees that could not be assigned to a party side
 
-571 rows, $1,010,230,184. These are left out of the tables and charts.
+571 rows, $1,010,230,179. These are left out of the tables and charts.
 
 | Race | Candidate | Party | Support/oppose | Rows | Amount |
 |---|---|---|---|---|---|
@@ -121,7 +121,7 @@ Notice cut-off for the named committees (latest regular-report coverage end date
 | AZ-01 | ALPONTE, MONICA MARIA | LIB | S | 14 | $98,844 |
 | NY-23 | LANGWORTHY, NICK | nan | S | 1 | $95,900 |
 
-Plus 60 smaller groups totalling $1,226,298.
+Plus 60 smaller groups totalling $1,226,294.
 
 5 rows ($946,106) are dated after the current week; they are in the transaction file but not the weekly tables or charts.
 
@@ -257,4 +257,4 @@ These rows were filed under a state or district that disagrees with the candidat
 | North Star | 2026-09-30 | 2026-10-15 | 23 | $6,300,418 |
 | The Georgia Way | 2026-09-29 | 2026-10-15 | 7 | $6,058,657 |
 | DSCC | 2026-11-23 | n/a | 358 | $67,653,728 |
-| Other D | 2026-12-07 | 2026-12-18 | 21,625 | $801,612,563 |
+| Other D | 2026-12-07 | 2026-12-18 | 21,626 | $801,614,159 |
