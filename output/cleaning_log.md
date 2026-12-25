@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-12-24T14:04:36.
+Data pulled 2026-12-25T14:02:31.
 
 ## Rows pulled
 
 - Processed Schedule E rows, House and Senate candidates, 2026 cycle: 84,403 from 1,063 committees
-- Raw e-file feed rows from filings received in the last 7 days: 1,418 distinct transactions (2,702 rows returned across overlapping pages)
+- Raw e-file feed rows from filings received in the last 7 days: 1,415 distinct transactions (2,697 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -14,8 +14,8 @@ Independent expenditures only. "All other committees" is every committee not nam
 | Step | Committee | Rows | Amount |
 |---|---|---|---|
 | 1a. E-file rows added (filings not yet in processed data) | HMP | 892 | $125,228,360 |
-| 1a. E-file rows added (filings not yet in processed data) | All other committees | 515 | $9,747,863 |
-| 1a. E-file rows added (filings not yet in processed data) | **All** | **1,407** | **$134,976,223** |
+| 1a. E-file rows added (filings not yet in processed data) | All other committees | 513 | $9,736,531 |
+| 1a. E-file rows added (filings not yet in processed data) | **All** | **1,405** | **$134,964,891** |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | HMP | 424 | $45,861,944 |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 83 | $5,792,255 |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | **All** | **507** | **$51,654,199** |
@@ -69,7 +69,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (special) | HMP | 6 | $930,876 |
 | 5. Dropped: not 2026 general (special) | **All** | **752** | **$30,151,346** |
 
-Final cleaned general-election independent expenditure rows: **33,755**, $2,252,143,291.
+Final cleaned general-election independent expenditure rows: **33,753**, $2,252,131,959.
 
 Coordinated party expenditure rows added (Schedule F): **2,248**, $394,922,179.
 - NRCC filing 2033415: 339 Schedule F rows read from the raw filing because the API had not loaded them
@@ -302,4 +302,4 @@ These rows were filed under a state or district that disagrees with the candidat
 | North Star | 2026-09-30 | 2026-10-15 | 23 | $6,300,418 |
 | The Georgia Way | 2026-09-29 | 2026-10-15 | 7 | $6,058,657 |
 | DSCC | 2026-11-23 | n/a | 358 | $67,653,728 |
-| Other D | 2026-12-07 | 2026-12-24 | 21,705 | $800,779,680 |
+| Other D | 2026-12-07 | 2026-12-24 | 21,703 | $800,768,348 |
