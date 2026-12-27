@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-12-26T13:05:09.
+Data pulled 2026-12-27T13:36:49.
 
 ## Rows pulled
 
 - Processed Schedule E rows, House and Senate candidates, 2026 cycle: 84,403 from 1,063 committees
-- Raw e-file feed rows from filings received in the last 7 days: 1,381 distinct transactions (2,633 rows returned across overlapping pages)
+- Raw e-file feed rows from filings received in the last 7 days: 1,344 distinct transactions (1,344 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -14,8 +14,8 @@ Independent expenditures only. "All other committees" is every committee not nam
 | Step | Committee | Rows | Amount |
 |---|---|---|---|
 | 1a. E-file rows added (filings not yet in processed data) | HMP | 892 | $125,228,360 |
-| 1a. E-file rows added (filings not yet in processed data) | All other committees | 479 | $5,251,831 |
-| 1a. E-file rows added (filings not yet in processed data) | **All** | **1,371** | **$130,480,191** |
+| 1a. E-file rows added (filings not yet in processed data) | All other committees | 442 | $5,102,404 |
+| 1a. E-file rows added (filings not yet in processed data) | **All** | **1,334** | **$130,330,764** |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | HMP | 424 | $45,861,944 |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 72 | $1,317,326 |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | **All** | **496** | **$47,179,270** |
@@ -30,7 +30,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 3. Dropped: memo / memoed-subtotal rows | WinSenate | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | SLF | 2 | $2,060 |
 | 3. Dropped: memo / memoed-subtotal rows | **All** | **4,202** | **$8,038,992,204** |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,750 | $1,297,986,097 |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,725 | $1,297,866,794 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | SLF | 847 | $352,650,468 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | HMP | 1,536 | $282,886,042 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | WinSenate | 463 | $282,361,352 |
@@ -44,7 +44,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Maine Standard | 20 | $9,914,100 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Georgia Way | 9 | $7,120,071 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | Cornhusker Majority | 25 | $7,079,253 |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **26,609** | **$3,069,270,638** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **26,584** | **$3,069,151,335** |
 | 5. Dropped: not 2026 general (convention) | All other committees | 8 | $1,227 |
 | 5. Dropped: not 2026 general (convention) | **All** | **8** | **$1,227** |
 | 5. Dropped: not 2026 general (general in another year) | All other committees | 483 | $1,001,330,228 |
@@ -69,7 +69,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (special) | HMP | 6 | $930,876 |
 | 5. Dropped: not 2026 general (special) | **All** | **752** | **$30,151,346** |
 
-Final cleaned general-election independent expenditure rows: **33,753**, $2,252,131,963.
+Final cleaned general-election independent expenditure rows: **33,741**, $2,252,101,839.
 
 Coordinated party expenditure rows added (Schedule F): **2,248**, $394,922,179.
 - NRCC filing 2033415: 339 Schedule F rows read from the raw filing because the API had not loaded them
@@ -302,4 +302,4 @@ These rows were filed under a state or district that disagrees with the candidat
 | North Star | 2026-09-30 | 2026-10-15 | 23 | $6,300,418 |
 | The Georgia Way | 2026-09-29 | 2026-10-15 | 7 | $6,058,657 |
 | DSCC | 2026-11-23 | n/a | 358 | $67,653,728 |
-| Other D | 2026-12-07 | 2026-12-24 | 21,703 | $800,768,353 |
+| Other D | 2026-12-07 | 2026-12-24 | 21,691 | $800,738,229 |
