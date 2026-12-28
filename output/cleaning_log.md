@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-12-27T13:36:49.
+Data pulled 2026-12-28T17:44:19.
 
 ## Rows pulled
 
 - Processed Schedule E rows, House and Senate candidates, 2026 cycle: 84,403 from 1,063 committees
-- Raw e-file feed rows from filings received in the last 7 days: 1,344 distinct transactions (1,344 rows returned across overlapping pages)
+- Raw e-file feed rows from filings received in the last 7 days: 1,343 distinct transactions (2,575 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -72,15 +72,15 @@ Independent expenditures only. "All other committees" is every committee not nam
 Final cleaned general-election independent expenditure rows: **33,741**, $2,252,101,839.
 
 Coordinated party expenditure rows added (Schedule F): **2,248**, $394,922,179.
-- NRCC filing 2033415: 339 Schedule F rows read from the raw filing because the API had not loaded them
-- NRCC filing 2058177: 487 Schedule F rows read from the raw filing because the API had not loaded them
 - NRCC filing 2039287: 213 Schedule F rows read from the raw filing because the API had not loaded them
-- NRSC filing 2057124: 25 Schedule F rows read from the raw filing because the API had not loaded them
-- NRSC filing 2038496: 11 Schedule F rows read from the raw filing because the API had not loaded them
+- NRCC filing 2058177: 487 Schedule F rows read from the raw filing because the API had not loaded them
+- NRCC filing 2033415: 339 Schedule F rows read from the raw filing because the API had not loaded them
 - NRSC filing 2032982: 35 Schedule F rows read from the raw filing because the API had not loaded them
-- DCCC filing 2059875: 111 Schedule F rows read from the raw filing because the API had not loaded them
+- NRSC filing 2038496: 11 Schedule F rows read from the raw filing because the API had not loaded them
+- NRSC filing 2057124: 25 Schedule F rows read from the raw filing because the API had not loaded them
 - DCCC filing 2058432: 303 Schedule F rows read from the raw filing because the API had not loaded them
 - DCCC filing 2033299: 139 Schedule F rows read from the raw filing because the API had not loaded them
+- DCCC filing 2059875: 111 Schedule F rows read from the raw filing because the API had not loaded them
 - DSCC filing 2038862: 61 Schedule F rows read from the raw filing because the API had not loaded them
 - DSCC filing 2057577: 100 Schedule F rows read from the raw filing because the API had not loaded them
 - DSCC filing 2033001: 164 Schedule F rows read from the raw filing because the API had not loaded them
@@ -121,7 +121,7 @@ Notice cut-off for the named committees (latest regular-report coverage end date
 
 Plus 61 smaller groups totalling $1,254,723.
 
-5 rows ($946,106) are dated after the current week; they are in the transaction file but not the weekly tables or charts.
+4 rows ($934,106) are dated after the current week; they are in the transaction file but not the weekly tables or charts.
 
 ## Reconciliation against FEC aggregates
 
@@ -293,7 +293,7 @@ These rows were filed under a state or district that disagrees with the candidat
 | MAGA Inc. | 2026-10-12 | 2026-10-20 | 73 | $33,755,900 |
 | No Going Back PAC | 2026-10-19 | 2026-10-20 | 1,157 | $187,807,636 |
 | Safety & Affordability PAC | 2026-10-15 | 2026-10-20 | 30 | $16,216,833 |
-| Other R | 2026-12-08 | 2026-12-23 | 9,371 | $602,836,825 |
+| Other R | 2026-12-28 | 2026-12-23 | 9,372 | $602,848,825 |
 | HMP | 2026-10-15 | 2026-12-22 | 609 | $117,517,039 |
 | DCCC | 2026-11-12 | n/a | 646 | $96,247,288 |
 | SMP | no general-election spending | n/a | 0 | $0 |
