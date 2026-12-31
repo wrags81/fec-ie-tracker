@@ -1,11 +1,11 @@
 # Cleaning log
 
-Data pulled 2026-12-30T14:53:32.
+Data pulled 2026-12-31T15:17:35.
 
 ## Rows pulled
 
-- Processed Schedule E rows, House and Senate candidates, 2026 cycle: 84,903 from 1,063 committees
-- Raw e-file feed rows from filings received in the last 7 days: 248 distinct transactions (248 rows returned across overlapping pages)
+- Processed Schedule E rows, House and Senate candidates, 2026 cycle: 85,513 from 1,064 committees
+- Raw e-file feed rows from filings received in the last 7 days: 117 distinct transactions (117 rows returned across overlapping pages)
 
 ## Rows added and dropped at each step
 
@@ -13,8 +13,8 @@ Independent expenditures only. "All other committees" is every committee not nam
 
 | Step | Committee | Rows | Amount |
 |---|---|---|---|
-| 1a. E-file rows added (filings not yet in processed data) | All other committees | 228 | $1,633,946 |
-| 1a. E-file rows added (filings not yet in processed data) | **All** | **228** | **$1,633,946** |
+| 1a. E-file rows added (filings not yet in processed data) | All other committees | 97 | $313,977 |
+| 1a. E-file rows added (filings not yet in processed data) | **All** | **97** | **$313,977** |
 | 1b. E-file-only rows ignored (filing already superseded by an amendment) | All other committees | 15 | $83,727 |
 | 1b. E-file-only rows ignored (filing already superseded by an amendment) | **All** | **15** | **$83,727** |
 | 1c. Processed rows dropped (filing amended by a newer e-file-only filing) | All other committees | 39 | $95,524 |
@@ -24,13 +24,13 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | HMP | 304 | $35,042,403 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | No Going Back PAC | 57 | $20,393,712 |
 | 2. Dropped: superseded amendment (not the most recent version of the filing) | **All** | **4,883** | **$320,108,001** |
-| 3. Dropped: memo / memoed-subtotal rows | All other committees | 4,015 | $8,031,517,053 |
+| 3. Dropped: memo / memoed-subtotal rows | All other committees | 4,008 | $8,053,956,836 |
 | 3. Dropped: memo / memoed-subtotal rows | HMP | 18 | $1,103,316 |
 | 3. Dropped: memo / memoed-subtotal rows | North Star | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | WinSenate | 1 | $50,000 |
 | 3. Dropped: memo / memoed-subtotal rows | SLF | 2 | $2,060 |
-| 3. Dropped: memo / memoed-subtotal rows | **All** | **4,037** | **$8,032,722,429** |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 20,820 | $1,321,534,072 |
+| 3. Dropped: memo / memoed-subtotal rows | **All** | **4,030** | **$8,055,162,211** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | All other committees | 21,165 | $1,355,786,671 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | SLF | 847 | $352,650,468 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | HMP | 1,536 | $282,886,042 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | WinSenate | 463 | $282,361,352 |
@@ -44,7 +44,7 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Maine Standard | 20 | $9,914,100 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | The Georgia Way | 9 | $7,120,071 |
 | 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | Cornhusker Majority | 25 | $7,079,253 |
-| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **26,679** | **$3,092,818,613** |
+| 4a. Dropped: 24/48-hour notice dated within a period covered by a regular report | **All** | **27,024** | **$3,127,071,212** |
 | 5. Dropped: not 2026 general (convention) | All other committees | 8 | $1,227 |
 | 5. Dropped: not 2026 general (convention) | **All** | **8** | **$1,227** |
 | 5. Dropped: not 2026 general (general in another year) | All other committees | 483 | $1,001,330,228 |
@@ -54,12 +54,12 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (no or other code) | **All** | **30** | **$5,218** |
 | 5. Dropped: not 2026 general (other) | All other committees | 37 | $1,001,310,058 |
 | 5. Dropped: not 2026 general (other) | **All** | **37** | **$1,001,310,058** |
-| 5. Dropped: not 2026 general (primary) | All other committees | 13,096 | $1,708,271,347 |
+| 5. Dropped: not 2026 general (primary) | All other committees | 13,097 | $1,708,271,669 |
 | 5. Dropped: not 2026 general (primary) | SLF | 83 | $6,844,268 |
 | 5. Dropped: not 2026 general (primary) | North Star | 2 | $1,010,128 |
 | 5. Dropped: not 2026 general (primary) | WinSenate | 4 | $617,896 |
 | 5. Dropped: not 2026 general (primary) | CLF | 21 | $264,240 |
-| 5. Dropped: not 2026 general (primary) | **All** | **13,206** | **$1,717,007,879** |
+| 5. Dropped: not 2026 general (primary) | **All** | **13,207** | **$1,717,008,201** |
 | 5. Dropped: not 2026 general (runoff) | All other committees | 767 | $64,479,362 |
 | 5. Dropped: not 2026 general (runoff) | MAGA Inc. | 2 | $827,711 |
 | 5. Dropped: not 2026 general (runoff) | CLF | 4 | $400,000 |
@@ -69,21 +69,21 @@ Independent expenditures only. "All other committees" is every committee not nam
 | 5. Dropped: not 2026 general (special) | HMP | 6 | $930,876 |
 | 5. Dropped: not 2026 general (special) | **All** | **752** | **$30,151,346** |
 
-Final cleaned general-election independent expenditure rows: **33,607**, $2,178,300,199.
+Final cleaned general-election independent expenditure rows: **33,747**, $2,227,354,205.
 
 Coordinated party expenditure rows added (Schedule F): **2,248**, $394,922,179.
 - NRCC filing 2033415: 339 Schedule F rows read from the raw filing because the API had not loaded them
 - NRCC filing 2058177: 487 Schedule F rows read from the raw filing because the API had not loaded them
 - NRCC filing 2039287: 213 Schedule F rows read from the raw filing because the API had not loaded them
-- NRSC filing 2057124: 25 Schedule F rows read from the raw filing because the API had not loaded them
-- NRSC filing 2038496: 11 Schedule F rows read from the raw filing because the API had not loaded them
 - NRSC filing 2032982: 35 Schedule F rows read from the raw filing because the API had not loaded them
-- DCCC filing 2059875: 111 Schedule F rows read from the raw filing because the API had not loaded them
+- NRSC filing 2038496: 11 Schedule F rows read from the raw filing because the API had not loaded them
+- NRSC filing 2057124: 25 Schedule F rows read from the raw filing because the API had not loaded them
 - DCCC filing 2058432: 303 Schedule F rows read from the raw filing because the API had not loaded them
 - DCCC filing 2033299: 139 Schedule F rows read from the raw filing because the API had not loaded them
+- DCCC filing 2059875: 111 Schedule F rows read from the raw filing because the API had not loaded them
 - DSCC filing 2038862: 61 Schedule F rows read from the raw filing because the API had not loaded them
-- DSCC filing 2057577: 100 Schedule F rows read from the raw filing because the API had not loaded them
 - DSCC filing 2033001: 164 Schedule F rows read from the raw filing because the API had not loaded them
+- DSCC filing 2057577: 100 Schedule F rows read from the raw filing because the API had not loaded them
 
 Notice cut-off for the named committees (latest regular-report coverage end date): CLF 2026-11-23; SLF 2026-11-23; Texas PAC 2026-11-23; Cornhusker Majority 2026-11-23; The Maine Standard 2026-11-23; MAGA Inc. 2026-11-23; No Going Back PAC 2026-11-23; Safety & Affordability PAC 2026-11-23; HMP 2026-11-23; SMP 2026-11-23; WinSenate 2026-11-23; Texas Forever 2026-11-23; North Star 2026-11-23; The Georgia Way 2026-11-23. For all other committees the cut-off is the latest date among that committee's regular-report rows.
 
@@ -129,7 +129,7 @@ The FEC's `/schedules/schedule_e/by_candidate/` aggregates and committee totals 
 
 | Committee | Regular-report rows here | FEC by_candidate total | Gap | FEC committee-total IEs (through) | Gap |
 |---|---|---|---|---|---|
-| CLF | $67,898,719 | $67,698,719 | +0.3% | $223,013,725 (2026-11-23) | -69.6% **(over 2%)** |
+| CLF | $138,051,007 | $137,398,007 | +0.5% | $223,013,725 (2026-11-23) | -38.1% **(over 2%)** |
 | NRCC | $0 | $0 | n/a | $0 (2026-11-23) | n/a |
 | SLF | $173,259,573 | $172,580,172 | +0.4% | $352,658,785 (2026-11-23) | -50.9% **(over 2%)** |
 | Texas PAC | $131,529,652 | $131,529,652 | +0.0% | $181,850,225 (2026-11-23) | -27.7% **(over 2%)** |
@@ -162,7 +162,7 @@ The FEC's `/schedules/schedule_e/by_candidate/` aggregates and committee totals 
 | Committee | Race | Regular-report rows here | FEC by_candidate |
 |---|---|---|---|
 | HMP | NJ-07 | $1,058,447 | $0 |
-| CLF | AK-AL | $200,000 | $0 |
+| CLF | AK-AL | $653,000 | $0 |
 | SLF | NH-SEN | $6,298,488 | $6,070,538 |
 | MAGA Inc. | VA-05 | $110,478 | $0 |
 | No Going Back PAC | VA-05 | $452,499 | $211,386 |
@@ -237,7 +237,7 @@ These rows were filed under a state or district that disagrees with the candidat
 
 | Spender | Latest date in cleaned data | Latest filing received | Rows | Total |
 |---|---|---|---|---|
-| CLF | 2026-10-06 | 2026-10-15 | 271 | $67,634,479 |
+| CLF | 2026-10-21 | 2026-10-22 | 510 | $137,786,768 |
 | NRCC | 2026-11-05 | n/a | 1,106 | $130,255,059 |
 | SLF | 2026-09-30 | 2026-10-15 | 274 | $166,415,305 |
 | Texas PAC | 2026-10-01 | 2026-10-15 | 35 | $131,529,652 |
@@ -247,7 +247,7 @@ These rows were filed under a state or district that disagrees with the candidat
 | MAGA Inc. | 2026-10-12 | 2026-10-20 | 73 | $33,755,900 |
 | No Going Back PAC | 2026-10-19 | 2026-10-20 | 1,157 | $187,807,636 |
 | Safety & Affordability PAC | 2026-10-15 | 2026-10-20 | 30 | $16,216,833 |
-| Other R | 2026-12-28 | 2026-12-29 | 9,367 | $602,697,405 |
+| Other R | 2026-12-28 | 2026-12-29 | 9,331 | $580,424,506 |
 | HMP | 2026-09-30 | 2026-10-20 | 406 | $44,758,628 |
 | DCCC | 2026-11-12 | n/a | 646 | $96,247,288 |
 | SMP | no general-election spending | n/a | 0 | $0 |
@@ -256,4 +256,4 @@ These rows were filed under a state or district that disagrees with the candidat
 | North Star | 2026-09-30 | 2026-10-15 | 23 | $6,300,418 |
 | The Georgia Way | 2026-09-29 | 2026-10-15 | 7 | $6,058,657 |
 | DSCC | 2026-11-23 | n/a | 358 | $67,653,728 |
-| Other D | 2026-12-07 | 2026-12-29 | 21,765 | $799,846,419 |
+| Other D | 2026-12-07 | 2026-12-29 | 21,702 | $801,021,036 |
